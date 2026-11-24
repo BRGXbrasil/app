@@ -1,4 +1,4 @@
-# BRGX Hub — Studio Aurora
+# BRGX Hub — Studio Diego
 
 Demonstração comercial baseada na interface do Hub produzido pela BRGX. Os registros de exemplo são fictícios. Os fluxos simulados rodam no navegador e as alterações são salvas localmente neste dispositivo. Integrações de produção ficam indisponíveis.
 
